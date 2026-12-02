@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://saltcitydefense.com/violent-crimes.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -112,12 +112,18 @@
   <!-- Blog hub -->
   <url>
     <loc>https://saltcitydefense.com/blog.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Blog articles -->
+  <url>
+    <loc>https://saltcitydefense.com/blog/utah-stalking-charges-course-of-conduct.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://saltcitydefense.com/blog/possession-with-intent-to-distribute-utah.html</loc>
     <lastmod>2026-11-28</lastmod>
