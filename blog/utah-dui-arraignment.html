@@ -14,7 +14,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="Salt City Defense" />
   <meta property="article:published_time" content="2025-06-10" />
-  <meta property="article:modified_time" content="2026-11-13" />
+  <meta property="article:modified_time" content="2026-12-17" />
   <meta property="article:author" content="Cliff Venable" />
   <meta property="article:section" content="DUI" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -41,7 +41,7 @@
         },
         "url": "https://saltcitydefense.com/blog/utah-dui-arraignment.html",
         "datePublished": "2025-06-10",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-17",
         "articleSection": "DUI",
         "keywords": ["Utah DUI arraignment", "DUI attorney Salt Lake City", "Utah DUI process", "DUI arraignment what to expect", "first court appearance DUI Utah"],
         "wordCount": 1650,
@@ -327,6 +327,8 @@
     .related__grid { display: grid; grid-template-columns: 1fr; gap: 2px; }
     @media (min-width: 600px) { .related__grid { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 900px) { .related__grid { grid-template-columns: 1fr 1fr 1fr; } }
+    /* four-card layout: scoped to pages that carry the --four modifier */
+    @media (min-width: 900px) { .related__grid--four { grid-template-columns: 1fr 1fr; } }
 
     /* Reuse pcard styles from blog.html */
     article.pcard { background: var(--dark); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background 200ms; }
@@ -677,7 +679,7 @@
       <div class="related__label-bar"></div>
       <span class="related__label-text" id="related-heading">Related Articles</span>
     </div>
-    <div class="related__grid">
+    <div class="related__grid related__grid--four">
 
       <article class="pcard r">
         <div class="pcard__inner">
@@ -723,6 +725,23 @@
           <p class="pcard__excerpt">Many defendants waive the preliminary hearing without knowing what it is. For felony cases, this is often your first real opportunity to challenge the state's evidence.</p>
           <div class="pcard__foot">
             <time class="pcard__date" datetime="2025-03-14">Mar 14, 2025</time>
+            <div class="pcard__arrow" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pcard r">
+        <div class="pcard__inner">
+          <div class="pcard__top">
+            <span class="pcard__cat">DUI</span>
+            <span class="pcard__read">5 min</span>
+          </div>
+          <h2 class="pcard__title"><a href="felony-dui-utah-third-degree-felony.html">Felony DUI in Utah: When a DUI Becomes a Third-Degree Felony</a></h2>
+          <p class="pcard__excerpt">A DUI can become a third-degree felony in Utah after two prior convictions within 10 years or a prior felony DUI. See what counts and what it means.</p>
+          <div class="pcard__foot">
+            <time class="pcard__date" datetime="2026-12-17">Dec 17, 2026</time>
             <div class="pcard__arrow" aria-hidden="true">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </div>
