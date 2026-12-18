@@ -14,7 +14,7 @@
   <meta property="og:image:height" content="670" />
   <meta property="og:site_name" content="Salt City Defense" />
   <meta property="article:published_time" content="2026-10-01" />
-  <meta property="article:modified_time" content="2026-11-13" />
+  <meta property="article:modified_time" content="2026-12-17" />
   <meta property="article:author" content="Cliff Venable" />
   <meta property="article:section" content="Violent Crimes" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -41,7 +41,7 @@
         },
         "url": "https://saltcitydefense.com/blog/assault-battery-charges-salt-lake-city-utah-law.html",
         "datePublished": "2026-10-01",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-17",
         "articleSection": "Violent Crimes",
         "keywords": ["assault charge Salt Lake City", "Utah assault battery law", "self-defense Utah", "aggravated assault Utah"],
         "wordCount": 952,
@@ -279,6 +279,8 @@
     .related__grid { display: grid; grid-template-columns: 1fr; gap: 2px; }
     @media (min-width: 600px) { .related__grid { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 900px) { .related__grid { grid-template-columns: 1fr 1fr 1fr; } }
+    /* four-card layout: scoped to pages that carry the --four modifier */
+    @media (min-width: 900px) { .related__grid--four { grid-template-columns: 1fr 1fr; } }
 
     /* Reuse pcard styles from blog.html */
     article.pcard { background: var(--dark); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background 200ms; }
@@ -574,7 +576,7 @@
       <div class="related__label-bar"></div>
       <span class="related__label-text" id="related-heading">Related Articles</span>
     </div>
-    <div class="related__grid">
+    <div class="related__grid related__grid--four">
 
       <article class="pcard r">
         <div class="pcard__inner">
@@ -620,6 +622,23 @@
           <p class="pcard__excerpt">Domestic violence cases move on mandatory arrest, no diversion, and sentence enhancement. Here's the procedural timeline from arrest forward.</p>
           <div class="pcard__foot">
             <time class="pcard__date" datetime="2026-10-01">Oct 1, 2026</time>
+            <div class="pcard__arrow" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pcard r">
+        <div class="pcard__inner">
+          <div class="pcard__top">
+            <span class="pcard__cat">Violent Crimes</span>
+            <span class="pcard__read">5 min</span>
+          </div>
+          <h2 class="pcard__title"><a href="utah-stalking-charges-course-of-conduct.html">Charged With Stalking in Utah? How Two Acts Can Become a Criminal Case</a></h2>
+          <p class="pcard__excerpt">Stalking in Utah can start with just two acts, including texts or social media. Learn the elements, penalty levels, and how these cases are defended.</p>
+          <div class="pcard__foot">
+            <time class="pcard__date" datetime="2026-12-01">Dec 1, 2026</time>
             <div class="pcard__arrow" aria-hidden="true">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </div>
