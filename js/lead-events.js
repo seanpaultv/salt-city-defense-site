@@ -15,6 +15,16 @@
   }
 
   /* Phone and text links: one delegated listener, never blocks the link. */
+
+  /* Only the firm's own number counts; jail and other third-party numbers don't. */
+  var FIRM_NUMBER = /^(\+?1)?9197446471$/;
+
+  function isFirmNumber(href) {
+    var number = href.replace(/^(tel|sms):/, '').split(/[?&;]/)[0];
+    try { number = decodeURIComponent(number); } catch (err) {}
+    return FIRM_NUMBER.test(number.replace(/[\s\-().]/g, ''));
+  }
+
   function linkLocation(link) {
     if (link.closest('.mob-cta')) return 'mobile_cta';
     if (link.closest('footer')) return 'footer';
@@ -25,7 +35,7 @@
 
   document.addEventListener('click', function (e) {
     var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
-    if (!link) return;
+    if (!link || !isFirmNumber(link.getAttribute('href'))) return;
     var name = link.getAttribute('href').indexOf('sms:') === 0 ? 'text_click' : 'phone_click';
     send(name, { link_location: linkLocation(link), page_path: location.pathname });
   }, true);
