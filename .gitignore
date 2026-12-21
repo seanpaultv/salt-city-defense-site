@@ -1,0 +1,15 @@
+# Local tooling and OS files
+.claude/settings.local.json
+.DS_Store
+
+# Secrets: never commit
+.cloudflare_token_scd
+
+# Local-only source and working folders (leading slash = repo root only)
+/brand/
+/ovc/
+/google business profile/
+/knowledge files -scd/
+/knowledge files -s*.zip
+/rebuild screen grabs/
+/search console/
