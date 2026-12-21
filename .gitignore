@@ -13,3 +13,12 @@
 /knowledge files -s*.zip
 /rebuild screen grabs/
 /search console/
+
+# Internal notes, client drafts and source images
+/CLAUDE.md
+/blog/client-sign-off/
+/blog/081526/
+/blog/100126/
+/blog/101726/
+/blog/111226/
+/images/openart-image_*
