@@ -33,7 +33,12 @@
       "latitude": "40.7683212",
       "longitude": "-111.874406"
     },
-    "openingHours": "Mo-Su 00:00-24:00",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
     "priceRange": "$$"
   }
   </script>
@@ -863,7 +868,7 @@
         <div style="margin-top:22px;">
           <div class="footer__col-h">Location</div>
           <p style="font-size:.8rem;color:var(--mid);line-height:1.7;">40 S 600 E<br>Salt Lake City, UT 84102</p>
-          <p style="font-size:.75rem;color:rgba(107,115,121,.55);margin-top:8px;letter-spacing:0.04em;">Available 24 / 7</p>
+          <p style="font-size:.75rem;color:rgba(107,115,121,.55);margin-top:8px;letter-spacing:0.04em;">Mon–Fri, 9 AM–5 PM</p>
         </div>
       </div>
     </div>
